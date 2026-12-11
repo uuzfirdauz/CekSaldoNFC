@@ -3,6 +3,7 @@ package com.ceksaldo.nfc
 import android.app.PendingIntent
 import android.content.Intent
 import android.content.IntentFilter
+import android.net.Uri
 import android.nfc.NfcAdapter
 import android.nfc.Tag
 import android.os.Build
@@ -57,6 +58,7 @@ class MainActivity : AppCompatActivity() {
                 R.id.menu_reminder -> showReminderDialog()
                 R.id.menu_diag -> { item.isChecked = !item.isChecked; diag = item.isChecked
                     Toast.makeText(this, if (diag) "Mode diagnosa aktif: tempelkan kartu" else "Mode diagnosa mati", Toast.LENGTH_SHORT).show() }
+                R.id.menu_about -> showAboutDialog()
             }
             true
         }
@@ -140,6 +142,23 @@ class MainActivity : AppCompatActivity() {
             .setNegativeButton("Batal", null).show()
     }
 
+    private fun showAboutDialog() {
+        val v = layoutInflater.inflate(R.layout.dialog_about, null)
+        v.findViewById<TextView>(R.id.tvAboutVersion).text = "Versi ${BuildConfigVersion.name(this)}"
+        v.findViewById<View>(R.id.tvAboutEmail).setOnClickListener {
+            openUri("mailto:${getString(R.string.about_email)}?subject=" + Uri.encode("Cek Saldo NFC"))
+        }
+        v.findViewById<View>(R.id.btnDonate).setOnClickListener { openUri(URL_SAWERIA) }
+        v.findViewById<View>(R.id.btnGithub).setOnClickListener { openUri(URL_REPO) }
+        v.findViewById<View>(R.id.btnUpdate).setOnClickListener { openUri("$URL_REPO/releases/latest") }
+        AlertDialog.Builder(this).setView(v).setPositiveButton("Tutup", null).show()
+    }
+
+    private fun openUri(uri: String) {
+        runCatching { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(uri))) }
+            .onFailure { Toast.makeText(this, "Tidak ada aplikasi untuk membuka tautan", Toast.LENGTH_SHORT).show() }
+    }
+
     // 0 = tidak melakukan apapun, 1 = tampilkan pesan, 2 = buka pengaturan NFC
     private fun showReminderDialog() {
         val opts = arrayOf("Tidak melakukan apapun", "Tampilkan pesan saja", "Buka pengaturan NFC")
@@ -157,6 +176,9 @@ class MainActivity : AppCompatActivity() {
         super.finish()
     }
 }
+
+private const val URL_REPO = "https://github.com/uuzfirdauz/CekSaldoNFC"
+private const val URL_SAWERIA = "https://saweria.co/uuzfirdauzz"
 
 object BuildConfigVersion {
     fun name(a: AppCompatActivity): String =

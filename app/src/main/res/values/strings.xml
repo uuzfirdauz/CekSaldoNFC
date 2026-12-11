@@ -4,4 +4,13 @@
     <string name="enable_nfc">Klik di sini untuk mengaktifkan NFC</string>
     <string name="reading">Membaca kartu… jangan dilepas</string>
     <string name="supported">Kartu yang didukung: e-money · Flazz · Brizzi · TapCash · MegaCash · JakCard · KMT · JakLingko</string>
+    <string name="about_tagline">Cek saldo kartu uang elektronik\ncukup tempel ke HP.</string>
+    <string name="about_made_by">Dibuat oleh</string>
+    <string name="about_author">Uus Firdaus</string>
+    <string name="about_email">uuzfirdauzz@gmail.com</string>
+    <string name="about_donate">☕ Traktir kopi via Saweria</string>
+    <string name="about_github">GitHub</string>
+    <string name="about_update">Cek update</string>
+    <string name="about_credits">Terima kasih kepada proyek open-source\nosp-kue-reader &amp; Track-app (Apache-2.0)</string>
+    <string name="about_copyright">© 2026 Uus Firdaus</string>
 </resources>
