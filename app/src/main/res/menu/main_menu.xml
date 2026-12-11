@@ -1,0 +1,6 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_share" android:title="Bagikan…" />
+    <item android:id="@+id/menu_dark" android:title="Mode gelap" android:checkable="true" />
+    <item android:id="@+id/menu_reminder" android:title="Pengingat NFC aktif ketika keluar…" />
+    <item android:id="@+id/menu_diag" android:title="Mode diagnosa (log APDU)" android:checkable="true" />
+</menu>

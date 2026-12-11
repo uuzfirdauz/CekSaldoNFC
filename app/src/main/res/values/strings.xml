@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Cek Saldo NFC</string>
+    <string name="tap_card">Tempelkan kartu Anda di belakang perangkat</string>
+    <string name="enable_nfc">Klik di sini untuk mengaktifkan NFC</string>
+    <string name="reading">Membaca kartu… jangan dilepas</string>
+    <string name="supported">Kartu yang didukung: e-money · Flazz · Brizzi · TapCash · MegaCash · JakCard · KMT · JakLingko</string>
+</resources>

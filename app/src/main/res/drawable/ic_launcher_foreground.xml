@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- bayangan kartu -->
+    <path android:fillColor="#004D40" android:fillAlpha="0.35"
+        android:pathData="M32,46h32a4,4 0,0 1,4 4v16a4,4 0,0 1,-4 4h-32a4,4 0,0 1,-4 -4v-16a4,4 0,0 1,4 -4z"/>
+    <!-- kartu -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,43h32a4,4 0,0 1,4 4v16a4,4 0,0 1,-4 4h-32a4,4 0,0 1,-4 -4v-16a4,4 0,0 1,4 -4z"/>
+    <!-- chip -->
+    <path android:fillColor="#FFC107"
+        android:pathData="M33.5,48.5h7a1.5,1.5 0,0 1,1.5 1.5v5a1.5,1.5 0,0 1,-1.5 1.5h-7a1.5,1.5 0,0 1,-1.5 -1.5v-5a1.5,1.5 0,0 1,1.5 -1.5z"/>
+    <path android:strokeColor="#E0A000" android:strokeWidth="0.8"
+        android:pathData="M37,48.5v8M32,52.5h10"/>
+    <!-- garis nomor kartu -->
+    <path android:fillColor="#B2DFDB"
+        android:pathData="M33,60h18a1.2,1.2 0,0 1,0 2.4h-18a1.2,1.2 0,0 1,0 -2.4z"/>
+    <path android:fillColor="#B2DFDB"
+        android:pathData="M54,60h5a1.2,1.2 0,0 1,0 2.4h-5a1.2,1.2 0,0 1,0 -2.4z"/>
+    <!-- gelombang NFC -->
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3.6" android:strokeLineCap="round"
+        android:pathData="M70.6,48.4A9,9 0,0 1,70.6 61.6"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3.6" android:strokeLineCap="round"
+        android:pathData="M74.6,44.2A15,15 0,0 1,74.6 65.8"/>
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3.6" android:strokeLineCap="round"
+        android:pathData="M78.6,40A21,21 0,0 1,78.6 70"/>
+</vector>
