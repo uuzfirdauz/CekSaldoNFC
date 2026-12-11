@@ -49,7 +49,7 @@ class MainActivity : AppCompatActivity() {
         toolbar.setOnMenuItemClickListener { item ->
             when (item.itemId) {
                 R.id.menu_share -> startActivity(Intent.createChooser(Intent(Intent.ACTION_SEND)
-                    .setType("text/plain").putExtra(Intent.EXTRA_TEXT, "Cek saldo kartu e-money pakai HP NFC!"), "Bagikan"))
+                    .setType("text/plain").putExtra(Intent.EXTRA_TEXT, SHARE_TEXT), "Bagikan"))
                 R.id.menu_dark -> {
                     val on = !item.isChecked; item.isChecked = on
                     prefs.edit().putBoolean("dark", on).apply()
@@ -179,6 +179,11 @@ class MainActivity : AppCompatActivity() {
 
 private const val URL_REPO = "https://github.com/uuzfirdauz/CekSaldoNFC"
 private const val URL_SAWERIA = "https://saweria.co/uuzfirdauzz"
+private const val URL_DOWNLOAD = "$URL_REPO/releases/latest/download/CekSaldoNFC.apk"
+private const val SHARE_TEXT = "💳 Cek saldo e-money, Flazz, Brizzi, TapCash, KMT cukup tempel kartu ke HP!\n" +
+    "Gratis, tanpa iklan, tanpa internet.\n\n" +
+    "⬇️ Download Cek Saldo NFC:\n$URL_DOWNLOAD\n\n" +
+    "Syarat: HP Android dengan fitur NFC."
 
 object BuildConfigVersion {
     fun name(a: AppCompatActivity): String =
